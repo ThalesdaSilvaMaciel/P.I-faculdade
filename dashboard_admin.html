@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin</title>
+  <link rel="stylesheet" href="admin_base.css">
+</head>
+<body>
+<div class="admin-layout">
+  <aside class="sidebar">
+    <div class="logo">Senac</div>
+
+    <nav>
+      <a href="dashboard_admin.html" class="active">Dashboard</a>
+      <a href="cursos_admin.html">Cursos</a>
+      <a href="coordenador_admin.html">Coordenadores</a>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Super Admin</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Resumo geral da plataforma</p>
+        </div>
+      </div>
+
+      <section class="cards">
+        <article class="metric-card">
+          <h3>Alunos</h3>
+          <p>1.250</p>
+        </article>
+
+        <article class="metric-card">
+          <h3>Cursos</h3>
+          <p>35</p>
+        </article>
+
+        <article class="metric-card">
+          <h3>Coordenadores</h3>
+          <p>18</p>
+        </article>
+
+      </section>
+
+      <section class="card">
+        <div class="card-title">
+          <h2>&Uacute;ltimos alunos</h2>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Curso</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Jo&atilde;o Silva</td>
+                <td>ADS</td>
+                <td><span class="status active">Ativo</span></td>
+              </tr>
+              <tr>
+                <td>Maria Souza</td>
+                <td>Inform&aacute;tica</td>
+                <td><span class="status active">Ativo</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

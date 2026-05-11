@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hist&oacute;rico</title>
+  <link rel="stylesheet" href="aluno_base.css">
+</head>
+<body>
+<div class="student-layout">
+  <aside class="sidebar">
+    <h2 class="logo">Senac</h2>
+
+    <nav>
+      <a href="dashboard_aluno.html">Dashboard</a>
+      <a href="cursos_aluno.html">Cursos</a>
+      <a href="atividade_aluno.html">Atividades</a>
+      <a href="historico_aluno.html" class="active">Hist&oacute;rico</a>
+    </nav>
+  </aside>
+
+  <main class="student-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Aluno</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Hist&oacute;rico</h1>
+          <p>Acompanhe suas atividades recentes</p>
+        </div>
+
+        <input class="search" type="text" placeholder="Buscar...">
+      </div>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Atividades recentes</h2>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Atividade</th>
+                <th>Curso</th>
+                <th>Enviado em</th>
+                <th>Status</th>
+                <th>Horas</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+              <td>Trabalho de UX</td>
+              <td>UI Design</td>
+              <td>10/04/2026</td>
+              <td><span class="status approved">Aprovado</span></td>
+              <td>20h</td>
+            </tr>
+
+              <tr>
+              <td>Banco de Dados</td>
+              <td>ADS</td>
+              <td>05/04/2026</td>
+              <td><span class="status pending">Pendente</span></td>
+              <td>-</td>
+            </tr>
+
+              <tr>
+              <td>API Node.js</td>
+              <td>Back-end</td>
+              <td>01/04/2026</td>
+              <td><span class="status failed">Reprovado</span></td>
+              <td>6h</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

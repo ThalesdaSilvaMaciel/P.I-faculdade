@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enviar Atividade</title>
+  <link rel="stylesheet" href="aluno_base.css">
+</head>
+<body>
+<div class="student-layout">
+  <aside class="sidebar">
+    <h2 class="logo">Senac</h2>
+
+    <nav>
+      <a href="dashboard_aluno.html">Dashboard</a>
+      <a href="cursos_aluno.html">Cursos</a>
+      <a href="atividade_aluno.html" class="active">Atividades</a>
+      <a href="historico_aluno.html">Hist&oacute;rico</a>
+    </nav>
+  </aside>
+
+  <main class="student-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Aluno</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Enviar atividade</h1>
+        </div>
+      </div>
+
+      <section class="card activity-card">
+        <div class="card-header">
+          <h2>Atividade de Banco de Dados</h2>
+        </div>
+        <p>Envie o arquivo solicitado pelo professor e adicione uma observa&ccedil;&atilde;o, se necess&aacute;rio.</p>
+      </section>
+
+      <section class="card">
+        <form class="activity-form">
+          <label for="arquivo">Upload do arquivo</label>
+          <input id="arquivo" type="file">
+
+          <label for="comentario">Coment&aacute;rio</label>
+          <textarea id="comentario" placeholder="Digite alguma observa&ccedil;&atilde;o..."></textarea>
+
+          <button class="btn-primary" type="submit">Enviar atividade</button>
+        </form>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

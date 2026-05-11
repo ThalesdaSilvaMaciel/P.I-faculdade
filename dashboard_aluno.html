@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Aluno</title>
+  <link rel="stylesheet" href="aluno_base.css">
+</head>
+<body>
+<div class="student-layout">
+  <aside class="sidebar">
+    <h2 class="logo">Senac</h2>
+
+    <nav>
+      <a href="dashboard_aluno.html" class="active">Dashboard</a>
+      <a href="cursos_aluno.html">Cursos</a>
+      <a href="atividade_aluno.html">Atividades</a>
+      <a href="historico_aluno.html">Hist&oacute;rico</a>
+    </nav>
+  </aside>
+
+  <main class="student-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Aluno</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Ola, Jo&atilde;o</h1>
+          <p>Vamos continuar aprendendo</p>
+        </div>
+
+        <input class="search" type="text" placeholder="Buscar cursos...">
+      </div>
+
+      <section class="stats">
+        <article class="stat-card">
+          <span>Cursos ativos</span>
+          <strong>05</strong>
+        </article>
+
+        <article class="stat-card">
+          <span>Progresso geral</span>
+          <strong>72%</strong>
+        </article>
+
+        <article class="stat-card">
+          <span>Atividades</span>
+          <strong>03</strong>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Meus cursos</h2>
+        </div>
+
+        <div class="course-list">
+          <article class="course-row">
+            <div class="course-info">
+              <h3>UI/UX Design</h3>
+              <p>12 aulas</p>
+              <div class="progress-bar"><span style="width: 80%"></span></div>
+            </div>
+
+            <span class="status approved">Conclu&iacute;do</span>
+          </article>
+
+          <article class="course-row">
+            <div class="course-info">
+              <h3>JavaScript</h3>
+              <p>20 aulas</p>
+              <div class="progress-bar"><span style="width: 50%"></span></div>
+            </div>
+
+            <span class="status pending">Em andamento</span>
+          </article>
+
+          <article class="course-row">
+            <div class="course-info">
+              <h3>Banco de Dados</h3>
+              <p>15 aulas</p>
+              <div class="progress-bar"><span style="width: 20%"></span></div>
+            </div>
+
+            <span class="status failed">Pendente</span>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

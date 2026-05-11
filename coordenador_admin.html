@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coordenadores</title>
+  <link rel="stylesheet" href="admin_base.css">
+</head>
+<body>
+<div class="admin-layout">
+  <aside class="sidebar">
+    <div class="logo">Senac</div>
+
+    <nav>
+      <a href="dashboard_admin.html">Dashboard</a>
+      <a href="cursos_admin.html">Cursos</a>
+      <a href="coordenador_admin.html" class="active">Coordenadores</a>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Super Admin</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Coordenadores</h1>
+          <p>Gerencie os coordenadores dos cursos</p>
+        </div>
+        <button class="btn-primary" id="open-coordinator-form" type="button">+ Novo coordenador</button>
+      </div>
+
+      <section class="card form-panel" id="coordinator-form-panel" hidden>
+        <div class="card-title">
+          <h2 id="coordinator-form-title">Novo coordenador</h2>
+        </div>
+
+        <form id="coordinator-form" class="admin-form">
+          <input type="hidden" id="coordinator-id">
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="coordinator-name">Nome</label>
+              <input id="coordinator-name" type="text" required>
+            </div>
+
+            <div class="form-field">
+              <label for="coordinator-email">Email</label>
+              <input id="coordinator-email" type="email" required>
+            </div>
+
+            <div class="form-field">
+              <label for="coordinator-course">Curso</label>
+              <select id="coordinator-course" required></select>
+            </div>
+
+            <div class="form-field">
+              <label for="coordinator-status">Status</label>
+              <select id="coordinator-status" required>
+                <option value="ativo">Ativo</option>
+                <option value="inativo">Inativo</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn-primary" type="submit">Salvar</button>
+            <button class="btn-secondary" id="cancel-coordinator-form" type="button">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="table-header">
+          <input id="coordinator-search" type="text" placeholder="Pesquisar coordenador...">
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Curso</th>
+                <th>Status</th>
+                <th>A&ccedil;&otilde;es</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Jo&atilde;o Silva</td>
+                <td>joao@email.com</td>
+                <td>ADS</td>
+                <td><span class="status active">Ativo</span></td>
+                <td class="actions">
+                  <button class="btn-edit">Editar</button>
+                  <button class="btn-delete">Excluir</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td>Maria Souza</td>
+                <td>maria@email.com</td>
+                <td>Inform&aacute;tica</td>
+                <td><span class="status inactive">Inativo</span></td>
+                <td class="actions">
+                  <button class="btn-edit">Editar</button>
+                  <button class="btn-delete">Excluir</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

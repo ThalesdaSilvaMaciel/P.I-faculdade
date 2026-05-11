@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alunos</title>
+  <link rel="stylesheet" href="coordenador_base.css">
+</head>
+<body>
+<div class="coordinator-layout">
+  <aside class="sidebar">
+    <h2 class="logo">Senac</h2>
+
+    <nav>
+      <a href="dashboard_coordenador.html">Dashboard</a>
+      <a href="alunos_coordenador.html" class="active">Alunos</a>
+      <a href="submissoes_coordenador.html">Submiss&otilde;es</a>
+      <a href="gestao_coordenador.html">Gest&atilde;o</a>
+    </nav>
+  </aside>
+
+  <main class="coordinator-main">
+    <header class="topbar">
+      <div>
+        <h1>Alunos</h1>
+        <p>Gerencie os alunos acompanhados</p>
+      </div>
+
+      <input class="search" type="text" placeholder="Buscar aluno...">
+    </header>
+
+    <div class="page-actions">
+      <button class="btn-primary" id="open-student-form" type="button">+ Novo aluno</button>
+    </div>
+
+    <section class="card form-panel" id="student-form-panel" hidden>
+      <div class="card-header">
+        <h2 id="student-form-title">Novo aluno</h2>
+      </div>
+
+      <form id="student-form" class="coordinator-form">
+        <input type="hidden" id="student-id">
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="student-name">Nome</label>
+            <input id="student-name" type="text" required>
+          </div>
+
+          <div class="form-field">
+            <label for="student-email">Email</label>
+            <input id="student-email" type="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="student-course">Curso</label>
+            <select id="student-course" required></select>
+          </div>
+
+          <div class="form-field">
+            <label for="student-status">Status</label>
+            <select id="student-status" required>
+              <option value="ativo">Ativo</option>
+              <option value="inativo">Inativo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn-primary" type="submit">Salvar</button>
+          <button class="btn-secondary" id="cancel-student-form" type="button">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Email</th>
+              <th>Curso</th>
+              <th>Status</th>
+              <th>A&ccedil;&otilde;es</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>
+                <div class="person">
+                  <div class="avatar"></div>
+                  Jo&atilde;o Silva
+                </div>
+              </td>
+              <td>joao@email.com</td>
+              <td>ADS</td>
+              <td><span class="status active">Ativo</span></td>
+              <td class="actions">
+                <button class="btn-edit">Editar</button>
+                <button class="btn-delete">Excluir</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="person">
+                  <div class="avatar"></div>
+                  Maria Souza
+                </div>
+              </td>
+              <td>maria@email.com</td>
+              <td>Inform&aacute;tica</td>
+              <td><span class="status inactive">Inativo</span></td>
+              <td class="actions">
+                <button class="btn-edit">Editar</button>
+                <button class="btn-delete">Excluir</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

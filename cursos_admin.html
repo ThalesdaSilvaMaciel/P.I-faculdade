@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursos</title>
+  <link rel="stylesheet" href="admin_base.css">
+</head>
+<body>
+<div class="admin-layout">
+  <aside class="sidebar">
+    <div class="logo">Senac</div>
+
+    <nav>
+      <a href="dashboard_admin.html">Dashboard</a>
+      <a href="cursos_admin.html" class="active">Cursos</a>
+      <a href="coordenador_admin.html">Coordenadores</a>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Super Admin</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Cursos</h1>
+          <p>Gerencie os cursos cadastrados</p>
+        </div>
+        <button class="btn-primary" id="open-course-form" type="button">+ Novo curso</button>
+      </div>
+
+      <section class="card form-panel" id="course-form-panel" hidden>
+        <div class="card-title">
+          <h2 id="course-form-title">Novo curso</h2>
+        </div>
+
+        <form id="course-form" class="admin-form">
+          <input type="hidden" id="course-id">
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="course-name">Nome do curso</label>
+              <input id="course-name" type="text" required>
+            </div>
+
+            <div class="form-field">
+              <label for="course-category">Categoria</label>
+              <input id="course-category" type="text" required>
+            </div>
+
+            <div class="form-field">
+              <label for="course-instructor">Instrutor</label>
+              <input id="course-instructor" type="text" required>
+            </div>
+
+            <div class="form-field">
+              <label for="course-status">Status</label>
+              <select id="course-status" required>
+                <option value="ativo">Ativo</option>
+                <option value="inativo">Inativo</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn-primary" type="submit">Salvar</button>
+            <button class="btn-secondary" id="cancel-course-form" type="button">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="table-header">
+          <input id="course-search" type="text" placeholder="Buscar curso...">
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Curso</th>
+                <th>Categoria</th>
+                <th>Instrutor</th>
+                <th>Status</th>
+                <th>A&ccedil;&otilde;es</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>
+                  <strong>ADS</strong>
+                  <span>Desenvolvimento de Sistemas</span>
+                </td>
+                <td>Tecnologia</td>
+                <td>Jo&atilde;o Silva</td>
+                <td><span class="status active">Ativo</span></td>
+                <td class="actions">
+                  <button class="btn-edit">Editar</button>
+                  <button class="btn-delete">Excluir</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <strong>UX Design</strong>
+                  <span>Interface e Experi&ecirc;ncia</span>
+                </td>
+                <td>Design</td>
+                <td>Ana Souza</td>
+                <td><span class="status inactive">Inativo</span></td>
+                <td class="actions">
+                  <button class="btn-edit">Editar</button>
+                  <button class="btn-delete">Excluir</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gest&atilde;o</title>
+  <link rel="stylesheet" href="coordenador_base.css">
+</head>
+<body>
+<div class="coordinator-layout">
+  <aside class="sidebar">
+    <h2 class="logo">Senac</h2>
+
+    <nav>
+      <a href="dashboard_coordenador.html">Dashboard</a>
+      <a href="alunos_coordenador.html">Alunos</a>
+      <a href="submissoes_coordenador.html">Submiss&otilde;es</a>
+      <a href="gestao_coordenador.html" class="active">Gest&atilde;o</a>
+    </nav>
+  </aside>
+
+  <main class="coordinator-main">
+    <header class="topbar">
+      <div>
+        <h1>Gest&atilde;o</h1>
+        <p>Organize usu&aacute;rios e perfis</p>
+      </div>
+
+      <input class="search" type="text" placeholder="Buscar...">
+    </header>
+
+    <div class="page-actions">
+      <button class="btn-primary">+ Novo</button>
+    </div>
+
+    <section class="card">
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Tipo</th>
+              <th>Status</th>
+              <th>A&ccedil;&otilde;es</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Jo&atilde;o Silva</td>
+              <td>Aluno</td>
+              <td><span class="status active">Ativo</span></td>
+              <td class="actions">
+                <button class="btn-edit">Editar</button>
+                <button class="btn-delete">Excluir</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Maria Souza</td>
+              <td>Coordenador</td>
+              <td><span class="status active">Ativo</span></td>
+              <td class="actions">
+                <button class="btn-edit">Editar</button>
+                <button class="btn-delete">Excluir</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>

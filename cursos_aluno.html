@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursos</title>
+  <link rel="stylesheet" href="aluno_base.css">
+</head>
+<body>
+<div class="student-layout">
+  <aside class="sidebar">
+    <h2 class="logo">Senac</h2>
+
+    <nav>
+      <a href="dashboard_aluno.html">Dashboard</a>
+      <a href="cursos_aluno.html" class="active">Cursos</a>
+      <a href="atividade_aluno.html">Atividades</a>
+      <a href="historico_aluno.html">Hist&oacute;rico</a>
+    </nav>
+  </aside>
+
+  <main class="student-main">
+    <header class="topbar">
+      <div class="user">
+        <span>Aluno</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <section class="page">
+      <div class="page-header">
+        <div>
+          <h1>Cursos</h1>
+          <p>Explore os cursos dispon&iacute;veis</p>
+        </div>
+
+        <input class="search" type="text" placeholder="Buscar cursos...">
+      </div>
+
+      <div class="filters">
+        <button class="active">Todos</button>
+        <button>Frontend</button>
+        <button>Backend</button>
+        <button>Design</button>
+      </div>
+
+      <section class="course-grid">
+        <article class="course-card">
+          <div class="course-cover color-blue"></div>
+          <h2>HTML e CSS</h2>
+          <p>Aprenda a criar sites do zero</p>
+          <span>20 aulas</span>
+        </article>
+
+        <article class="course-card">
+          <div class="course-cover color-yellow"></div>
+          <h2>JavaScript</h2>
+          <p>Domine a l&oacute;gica da web</p>
+          <span>25 aulas</span>
+        </article>
+
+        <article class="course-card">
+          <div class="course-cover color-green"></div>
+          <h2>Node.js</h2>
+          <p>Backend com JavaScript</p>
+          <span>18 aulas</span>
+        </article>
+
+        <article class="course-card">
+          <div class="course-cover color-pink"></div>
+          <h2>UI/UX Design</h2>
+          <p>Design moderno com Figma</p>
+          <span>15 aulas</span>
+        </article>
+      </section>
+    </section>
+  </main>
+</div>
+<script src="../api.js" defer></script>
+</body>
+</html>
